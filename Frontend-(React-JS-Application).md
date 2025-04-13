@@ -38,13 +38,9 @@ To access GitHub package feeds or protected repositories:
 ### Install Dependencies
 
 Navigate to the client application directory:
-
-```bash
-cd {solution location}/AmeriCorps.MemberPortal/ClientApp
-npm I
-
-*
-
+   ```bash
+   cd {solution location}/AmeriCorps.MemberPortal/ClientApp
+   npm I
 
 ## Development Server
 
