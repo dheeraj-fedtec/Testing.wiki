@@ -41,4 +41,34 @@ Navigate to the client application directory:
 
 ```bash
 cd {solution location}/AmeriCorps.MemberPortal/ClientApp
-npm i
+npm I
+
+
+
+## Development Server
+
+If no new packages have been added, start the development server using:
+
+```bash
+npm run dev
+
+## Local API Proxy Configuration
+
+When developing locally, adjust the API proxy target in the `vite.config.js` file:
+
+```js
+server: {
+  proxy: {
+    '/api': {
+      target: 'https://app-memberportal-dev-001.azurewebsites.net/api',
+      changeOrigin: true,
+      rewrite: (path) => path.replace(/^\/api/, ''),
+    },
+  },
+}
+
+## Routing
+
+Routes are configured in:
+
+```{solution location}/AmeriCorps.MemberPortal/ClientApp/src/utils/Routes.ts
