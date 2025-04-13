@@ -34,14 +34,6 @@ To access GitHub package feeds or protected repositories:
 > If these variables are not set, Visual Studio will prompt you for credentials.
 
 ## Running the React Application
-
-### Install Dependencies
-
-Navigate to the client application directory:
-   ```bash
-   cd {solution location}/AmeriCorps.MemberPortal/ClientApp
-   npm I
-
 ## Development Server
 
 If no new packages have been added, start the development server using:
@@ -69,3 +61,12 @@ server: {
 Routes are configured in:
 
 ```{solution location}/AmeriCorps.MemberPortal/ClientApp/src/utils/Routes.ts
+
+
+### Install Dependencies
+
+Navigate to the client application directory:
+   ```bash
+   cd {solution location}/AmeriCorps.MemberPortal/ClientApp
+   npm I
+
