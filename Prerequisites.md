@@ -19,7 +19,7 @@ Install the following extensions to work with C# projects:
 > Opening the solution file (e.g., `.sln`) ensures the project loads correctly with all configurations.
 
 ## Database Tool
-- **DBeaver:** Use this tool to view and manage your database.
+- **DBeaver:** Use this tool to view and manage your database. Download it from the [DBeaver website](https://dbeaver.io/).
 
 ## Docker
 - **Docker Desktop:** Install Docker Desktop for running containerized environments.
