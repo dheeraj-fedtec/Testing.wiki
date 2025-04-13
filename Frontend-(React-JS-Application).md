@@ -34,34 +34,6 @@ To access GitHub package feeds or protected repositories:
 > If these variables are not set, Visual Studio will prompt you for credentials.
 
 ## Running the React Application
-## Development Server
-
-If no new packages have been added, start the development server using:
-
-```bash
-npm run dev
-
-## Local API Proxy Configuration
-
-When developing locally, adjust the API proxy target in the `vite.config.js` file:
-
-```js
-server: {
-  proxy: {
-    '/api': {
-      target: 'https://app-memberportal-dev-001.azurewebsites.net/api',
-      changeOrigin: true,
-      rewrite: (path) => path.replace(/^\/api/, ''),
-    },
-  },
-}
-
-## Routing
-
-Routes are configured in:
-
-```{solution location}/AmeriCorps.MemberPortal/ClientApp/src/utils/Routes.ts
-
 
 ### Install Dependencies
 
