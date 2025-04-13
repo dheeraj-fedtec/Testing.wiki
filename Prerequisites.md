@@ -1,4 +1,4 @@
-#Ensure you have the following tools and libraries installed on your local machine:
+# Ensure you have the following tools and libraries installed on your local machine:
 
 ## Node.js and NPM
 - **Install Node.js (version 20.11.1 recommended):** It comes with npm. 
