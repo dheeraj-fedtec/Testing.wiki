@@ -3,7 +3,7 @@
 Ensure you have the following tools and libraries installed on your local machine:
 
 ## Node.js and NPM
-- **Install Node.js:** It comes with npm.
+- **Install Node.js (version 20.11.1 recommended):** It comes with npm. 
 - **Recommended:** Use [nvm (Node Version Manager)](https://github.com/nvm-sh/nvm) to manage Node versions.
 
 ## .NET 8.0
