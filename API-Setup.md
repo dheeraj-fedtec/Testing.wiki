@@ -33,7 +33,7 @@ Place this file in each API's project folder (commonly excluded via .gitignore).
 
 ### 2. Database Schema Migration
 
-Open a terminal in the migrations project directory (e.g., AmeriCoeps.ApuName.Data.Migrations) and run:
+Open a terminal in the migrations project directory (e.g., AmeriCorps.AppName.Data.Migrations) and run:
 
 ```bash
 dotnet ef database update
