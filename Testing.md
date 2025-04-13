@@ -12,6 +12,22 @@ The React JS application is responsible for the front-end of the AmeriCorps Memb
 - **Download:** Get .NET 8.0 from the [official Microsoft download page](https://dotnet.microsoft.com/).
 - **IDE Options:** Use Visual Studio 2022, Visual Studio Code, or Rider as per your preference.
 
+## Running the React Application
+
+### Install Dependencies
+
+Navigate to the client application directory:
+   ```bash
+   cd {solution location}/AmeriCorps.MemberPortal/ClientApp
+   npm I
+
+### Install Dependencies
+
+Navigate to the client application directory:
+   ```bash
+   cd {solution location}/AmeriCorps.MemberPortal/ClientApp
+   npm I
+
 #### Setting Up Node
 
 1. **Install nvm:** Install [nvm for Windows](https://github.com/coreybutler/nvm-windows) or the equivalent for your operating system.
