@@ -43,6 +43,7 @@ Navigate to the client application directory:
 cd {solution location}/AmeriCorps.MemberPortal/ClientApp
 npm I
 
+*
 
 
 ## Development Server
