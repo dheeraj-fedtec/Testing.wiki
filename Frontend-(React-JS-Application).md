@@ -61,7 +61,7 @@ In the `vite.config.js` file, adjust the API proxy target if you're developing l
 server: {
     proxy: {
       '/api': {
-        target: 'https://app-memberportal-dev-001.azurewebsites.net/api',
+        target: 'https://app-memberportal-dev.azurewebsites.net/api',
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/api/, ''),
       },
