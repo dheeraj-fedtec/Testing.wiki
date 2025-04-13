@@ -44,7 +44,7 @@ cd {solution location}/AmeriCorps.MemberPortal/ClientApp
 npm i
 
 
-## Development Server
+### Development Server
 
 If no new packages have been added, start the development server using:
 
