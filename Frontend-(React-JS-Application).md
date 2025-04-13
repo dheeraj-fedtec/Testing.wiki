@@ -70,3 +70,4 @@ server: {
 
 Routes are configured in:
 
+```{solution location}/AmeriCorps.MemberPortal/ClientApp/src/utils/Routes.ts
