@@ -46,3 +46,10 @@ Navigate to the client application directory:
    ```bash
    cd {solution location}/AmeriCorps.MemberPortal/ClientApp
    npm I
+
+### Install Dependencies
+
+Navigate to the client application directory:
+   ```bash
+   cd {solution location}/AmeriCorps.MemberPortal/ClientApp
+   npm I
