@@ -43,6 +43,7 @@ Navigate to the client application directory:
 cd {solution location}/AmeriCorps.MemberPortal/ClientApp
 npm i
 
+
 ## Development Server
 
 If no new packages have been added, start the development server using:
