@@ -64,6 +64,13 @@ dotnet ef database update
 
 - Set your local connection string via `appsettings.local.json`
 
+### 2. Local Database Connection
+
+- Run the command in your terminal to make sure the Dotnet Environment is set to local to use the necessary settings
+```bash
+export DOTNET_ENVIRONMENT=local
+```
+
 ### 2. Launch the API
 
 Start the project from your IDE or by running the project via the command line.
@@ -72,3 +79,7 @@ Start the project from your IDE or by running the project via the command line.
 
 - Instead of a static client secret, when the API application starts, you will perform an `az login` using the Azure CLI. 
 - You will need to login with your FTSecures account and select the subscription to which you wish to connect
+
+### 4. Swagger
+
+- To view all available endpoints for the service, append `/swagger` to the base URL. This will open the Swagger UI displaying the complete list of endpoints.
