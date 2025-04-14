@@ -8,7 +8,7 @@ Ensure you have the following tools and libraries installed on your local machin
 - **Download and Install:** [Download from here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
 
 ## IDE
-- **Recommended IDEs:** Visual Studio 2022, Visual Studio Code, or JetBrains Rider.
+- **Recommended IDEs:** Visual Studio 2022 or Visual Studio Code
 
 ### For Visual Studio Code Users
 Install the following extensions to work with C# projects:
@@ -19,7 +19,11 @@ Install the following extensions to work with C# projects:
 > Opening the solution file (e.g., `.sln`) ensures the project loads correctly with all configurations.
 
 ## Database Tool
-- **DBeaver:** Use this tool to view and manage your database. Download it from the [DBeaver website](https://dbeaver.io/).
+- **DBeaver:** 
+  - Download it from the [DBeaver](https://dbeaver.io/).
+- **Postgres:**
+  - Download from [PostgreSQL](https://PostgreSQL.org/).
+
 
 ## Docker
 - **Docker Desktop:** Install Docker Desktop for running containerized environments.
