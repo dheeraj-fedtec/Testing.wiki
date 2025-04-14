@@ -20,9 +20,9 @@ Run this command in your terminal within your AmeriCorps folder where the file r
 docker compose up 
 ```
 
-## 2. Access via DBeaver
+## 2. Access via DBeaver/Postgres
 
-Once Docker is running, connect to the Postgres container using DBeaver with the appropriate connection settings:
+Once Docker is running, connect to the Postgres container using DBeaver/Postgres with the appropriate connection settings:
 - host
 - port
 - username
