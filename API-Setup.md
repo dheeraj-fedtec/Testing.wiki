@@ -10,6 +10,8 @@ The backend APIs follow a consistent structure:
 
 - **Postgres:**
   - Download from PostgreSQL.org.
+- **DBeaver:** 
+  - Download it from the [DBeaver website](https://dbeaver.io/).
 - **Entity Framework Tools:**
   - Ensure you have .NET 8 and EF tools installed (see EF CLI instructions).
 
