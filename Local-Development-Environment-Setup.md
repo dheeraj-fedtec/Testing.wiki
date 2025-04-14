@@ -27,3 +27,5 @@ Once Docker is running, connect to the Postgres container using DBeaver/Postgres
 - port
 - username
 - password
+
+### 3. Run the script below once to get the data from the Dev DB to your local DB 
