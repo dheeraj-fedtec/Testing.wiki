@@ -1,1 +1,5 @@
--
+- Prerequisites
+- Repository Cloning
+- FrontEnd
+- API 
+- Local Development
