@@ -1,5 +1,5 @@
 - Prerequisites
 - Repository Cloning
 - FrontEnd
-- API 
-- Local Development
+- BackEnd and Database Setup 
+- Unit Testing
