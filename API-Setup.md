@@ -53,4 +53,5 @@ Start the project from your IDE or by running the project via the command line.
 
 ### 3. Authentication Flow
 
-Instead of a static client secret, when the API application starts, you will perform an `az login` using the Azure CLI. This will prompt you to select the subscription to which you wish to connect.
+- Instead of a static client secret, when the API application starts, you will perform an `az login` using the Azure CLI. 
+- You will need to login with your FTSecures account and select the subscription to which you wish to connect
