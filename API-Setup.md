@@ -45,9 +45,7 @@ dotnet ef database update
 
 ### 1. Local Database Connection
 
-Choose one of the following options:
 - Set your local connection string via `appsettings.local.json`
-- Configure Azure Key Vault secrets through user secrets if connecting to a shared dev environment. See App Secrets Guide.
 
 ### 2. Launch the API
 
